@@ -17,8 +17,8 @@ status-website:
   # baseUrl: /your-repo-name
   logoUrl: https://vrc.ainounix.net/icon-192.png
   name: ainounix.net Status
-  introTitle: **ainounix.net** Status
-  introMessage: ainounix.net 関連サービスの稼働状況。[GitHub](https://github.com/iroriaino/ainounix-status)
+  introTitle: "**ainounix.net** Status"
+  introMessage: "ainounix.net 関連サービスの稼働状況。[GitHub](https://github.com/iroriaino/ainounix-status)"
   navbar:
     - title: Status
       href: /
