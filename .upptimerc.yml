@@ -15,6 +15,7 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.ainounix.net
   theme: night
+  js: 'document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;try{var u=new URL(a.href,location.href);if(u.origin!==location.origin&&(u.protocol==="https:"||u.protocol==="http:")){a.target="_blank";a.rel="noopener noreferrer";}}catch(_){}},true);'
   # baseUrl: /your-repo-name
   logoUrl: https://vrc.ainounix.net/icon-192.png
   name: ainounix.net Status
