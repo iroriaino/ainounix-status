@@ -4,11 +4,17 @@ repo: ainounix-status # The name of this repository
 
 sites:
   - name: Portal (ainounix.net)
+    slug: portal-ainounix-net
     url: https://ainounix.net/
+    icon: https://status.ainounix.net/icon-portal.svg
   - name: Blog (Irori's Notebook)
+    slug: blog-irori-s-notebook
     url: https://blog.ainounix.net/
-  - name: VRChat Photo Gallery
+    icon: https://status.ainounix.net/icon-blog.svg
+  - name: Photo Archive (Irori's VRChat photos)
+    slug: vr-chat-photo-gallery
     url: https://vrc.ainounix.net/
+    icon: https://status.ainounix.net/icon-gallery.svg
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
