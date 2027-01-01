@@ -5,32 +5,10 @@ repo: ainounix-status # The name of this repository
 sites:
   - name: Portal (ainounix.net)
     url: https://ainounix.net/
-  - name: Profile (ainounix.net/profile)
-    url: https://ainounix.net/profile/
-  - name: Contact (ainounix.net/contact)
-    url: https://ainounix.net/contact/
   - name: Blog (Irori's Notebook)
     url: https://blog.ainounix.net/
   - name: VRChat Photo Gallery
     url: https://vrc.ainounix.net/
-  - name: Image Storage (R2)
-    url: https://img.ainounix.net/full/108bd46e45e1a26f.webp
-  - name: Blog Engagement API (D1)
-    url: https://blog.ainounix.net/api/engagement?postId=status-check
-    expectedStatusCodes:
-      - 200
-  - name: Contact API (ainounix.net)
-    url: https://ainounix.net/api/contact
-    expectedStatusCodes:
-      - 405
-  - name: Now Playing API (Spotify)
-    url: https://ainounix.net/api/now-playing
-    expectedStatusCodes:
-      - 200
-  - name: Twitch Status API
-    url: https://ainounix.net/api/twitch-status
-    expectedStatusCodes:
-      - 200
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
@@ -48,12 +26,6 @@ status-website:
       href: /
     - title: Portal
       href: https://ainounix.net/
-    - title: Blog
-      href: https://blog.ainounix.net/
-    - title: Gallery
-      href: https://vrc.ainounix.net/
-    - title: Profile
-      href: https://ainounix.net/profile/
     - title: Contact
       href: https://ainounix.net/contact/
     - title: GitHub
