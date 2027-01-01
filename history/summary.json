@@ -2,7 +2,7 @@
   {
     "name": "Portal (ainounix.net)",
     "url": "https://ainounix.net/",
-    "icon": "https://icons.duckduckgo.com/ip3/ainounix.net.ico",
+    "icon": "https://status.ainounix.net/icon-portal.svg",
     "slug": "portal-ainounix-net",
     "status": "up",
     "uptime": "100.00%",
@@ -20,7 +20,7 @@
   {
     "name": "Blog (Irori's Notebook)",
     "url": "https://blog.ainounix.net/",
-    "icon": "https://icons.duckduckgo.com/ip3/blog.ainounix.net.ico",
+    "icon": "https://status.ainounix.net/icon-blog.svg",
     "slug": "blog-irori-s-notebook",
     "status": "up",
     "uptime": "100.00%",
@@ -36,9 +36,9 @@
     "dailyMinutesDown": {}
   },
   {
-    "name": "VRChat Photo Gallery",
+    "name": "Photo Archive (Irori's VRChat photos)",
     "url": "https://vrc.ainounix.net/",
-    "icon": "https://icons.duckduckgo.com/ip3/vrc.ainounix.net.ico",
+    "icon": "https://status.ainounix.net/icon-gallery.svg",
     "slug": "vr-chat-photo-gallery",
     "status": "up",
     "uptime": "100.00%",
