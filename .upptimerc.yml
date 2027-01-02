@@ -23,10 +23,13 @@ status-website:
   theme: night
   js: '(function(){function h(a){if(!a||!a.getAttribute)return;try{var u=new URL(a.href,location.href);if(u.origin!==location.origin&&(u.protocol==="https:"||u.protocol==="http:")){a.target="_blank";a.rel="noopener noreferrer";}}catch(_){}}function onEvt(e){var t=e.target;if(t&&t.nodeType!==1)t=t.parentElement;var a=t&&t.closest&&t.closest("a[href]");if(a)h(a);}document.addEventListener("click",onEvt,true);document.addEventListener("auxclick",onEvt,true);document.addEventListener("DOMContentLoaded",function(){var ls=document.querySelectorAll("a[href]");for(var i=0;i<ls.length;i++)h(ls[i]);});})();'
   # baseUrl: /your-repo-name
-  logoUrl: https://status.ainounix.net/icon-192.png
+  logoUrl: https://status.ainounix.net/icon-96.webp
   name: ainounix.net Status
   introTitle: "**ainounix.net** Status"
   introMessage: "ainounix.net 関連サービスの稼働状況。[GitHub](https://github.com/iroriaino/ainounix-status)"
+  metaTags:
+    - name: description
+      content: "ainounix.net 関連サービス（Portal / Blog / Photo Archive）の稼働状況・レスポンスタイム監視ページ。"
   navbar:
     - title: Status
       href: /
