@@ -21,9 +21,9 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.ainounix.net
   theme: night
-  js: 'document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;try{var u=new URL(a.href,location.href);if(u.origin!==location.origin&&(u.protocol==="https:"||u.protocol==="http:")){a.target="_blank";a.rel="noopener noreferrer";}}catch(_){}},true);'
+  js: '(function(){function h(a){if(!a||!a.getAttribute)return;try{var u=new URL(a.href,location.href);if(u.origin!==location.origin&&(u.protocol==="https:"||u.protocol==="http:")){a.target="_blank";a.rel="noopener noreferrer";}}catch(_){}}function onEvt(e){var t=e.target;if(t&&t.nodeType!==1)t=t.parentElement;var a=t&&t.closest&&t.closest("a[href]");if(a)h(a);}document.addEventListener("click",onEvt,true);document.addEventListener("auxclick",onEvt,true);document.addEventListener("DOMContentLoaded",function(){var ls=document.querySelectorAll("a[href]");for(var i=0;i<ls.length;i++)h(ls[i]);});})();'
   # baseUrl: /your-repo-name
-  logoUrl: https://vrc.ainounix.net/icon-192.png
+  logoUrl: https://status.ainounix.net/icon-192.png
   name: ainounix.net Status
   introTitle: "**ainounix.net** Status"
   introMessage: "ainounix.net 関連サービスの稼働状況。[GitHub](https://github.com/iroriaino/ainounix-status)"
